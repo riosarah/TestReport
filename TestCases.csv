@@ -6,3 +6,13 @@ Documentation sorted by date;20.11.2025;12.12.2025
 Role based access to group;01.12.2025;25.02.2026
 Child name substitution;04.12.2025;01.01.2026
 Reflection form creation;12.12.2025;15.02.2026
+Containerization and Orchestration;15.12.2025;10.01.2026
+API Schema and Error Handling;20.12.2025;15.01.2026
+Adjustable LLM Sensitivity;02.01.2026;20.01.2026
+ML Pipeline Deterministic Classification;05.01.2026;28.01.2026
+LLM Probabilistic Fallback Routing;10.01.2026;02.02.2026
+Manual Context Override (Unhooking ML/LLM);15.01.2026;08.02.2026
+Strict JSON Schema Coercion & Recovery;20.01.2026;12.02.2026
+AI Confidence Logging and UI Display;25.01.2026;18.02.2026
+Prompt Constraints and Persona;01.02.2026;22.02.2026
+Batch Accuracy Validation;05.02.2026;26.02.2026
